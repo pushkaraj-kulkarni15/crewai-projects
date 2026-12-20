@@ -7,6 +7,7 @@ Small projects I'm building to learn [CrewAI](https://docs.crewai.com).
 | Project | What it does |
 |---|---|
 | [researcher](researcher/) | Two agents that research a topic and write a markdown report |
+| [debate](debate/) | Two agents argue for and against a topic, and a judge summarizes and scores the debate |
 
 ## Running a project
 

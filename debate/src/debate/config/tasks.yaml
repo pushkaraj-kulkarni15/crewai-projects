@@ -1,0 +1,26 @@
+pro-argument:
+  description: >
+    Come up with concise and clear arguments in favor of {topic}. Each argument should be a single sentence.
+  expected_output: >
+    A list of concise and clear arguments in favor of {topic}, each presented as a single sentence.
+  agent: pro_debator
+
+against-argument:
+  description: >
+    Come up with concise and clear arguments against {topic}. Each argument should be a single sentence.
+  expected_output: >
+    A list of concise and clear arguments against {topic}, each presented as a single sentence.
+  agent: against_debator
+
+judge_task:
+  description: >
+    Summarize the debate on {topic} by providing a concise overview of the 
+    arguments presented by both sides. 
+    Highlight key points and wrong arguments presented by each side. 
+    Strictly stick to the arguments presented by both sides and 
+    avoid introducing any new information or personal opinions.
+    Form a clear opinion on which side is more convincing based on the arguments presented and provide a score out of 10 for each side.
+  expected_output: >
+    A concise summary of the debate on {topic}, including key arguments 
+    from both sides and score out of 10 for each side written into result.md.
+  agent: judge
