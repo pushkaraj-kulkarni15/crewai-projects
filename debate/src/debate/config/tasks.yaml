@@ -2,6 +2,7 @@ pro-argument:
   description: >
     Come up with concise and clear arguments in favor of {topic}. Each argument should be a single sentence.
   expected_output: >
+    Start with the heading "Pro opening arguments on {topic}".
     A list of concise and clear arguments in favor of {topic}, each presented as a single sentence.
   agent: pro_debator
 
@@ -9,8 +10,33 @@ against-argument:
   description: >
     Come up with concise and clear arguments against {topic}. Each argument should be a single sentence.
   expected_output: >
+    Start with the heading "Against opening arguments on {topic}".
     A list of concise and clear arguments against {topic}, each presented as a single sentence.
   agent: against_debator
+
+pro-rebuttal:
+  description: >
+    Give counter arguments to any two arguments made against {topic}.
+    Each rebuttal should be logical and with clear reasoning.
+  expected_output: >
+    Start with the heading "Pro rebuttals on {topic}".
+    A reference to the points made against {topic} for which you are 
+    providing counter arguments, along with a list of concise and clear 
+    rebuttals to those points.
+  agent: pro_debator
+  context: [against_argument]
+
+against-rebuttal:
+  description: >
+    Give counter arguments to any two arguments made in favor of {topic}.
+    Each rebuttal should be logical and with clear reasoning.
+  expected_output: >
+    Start with the heading "Against rebuttals on {topic}".
+    A reference to the points made in favor of {topic} for which you are 
+    providing counter arguments, along with a list of concise and clear 
+    rebuttals to those points.
+  agent: against_debator
+  context: [pro_argument]
 
 judge_task:
   description: >
@@ -22,5 +48,5 @@ judge_task:
     Form a clear opinion on which side is more convincing based on the arguments presented and provide a score out of 10 for each side.
   expected_output: >
     A concise summary of the debate on {topic}, including key arguments 
-    from both sides and score out of 10 for each side written into result.md.
+    from both sides and score out of 10 for each side.
   agent: judge

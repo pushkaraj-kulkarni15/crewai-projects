@@ -18,7 +18,7 @@ def run():
     Run the crew.
     """
     inputs = {
-        'topic': 'AI will eliminate white collar jobs in next 10 years',
+        'topic': input("Enter the debate topic: "),
         'current_year': str(datetime.now().year)
     }
 

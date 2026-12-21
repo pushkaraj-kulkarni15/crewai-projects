@@ -55,6 +55,18 @@ class Debate():
         )
 
     @task
+    def pro_rebuttal(self) -> Task:
+        return Task(
+            config=self.tasks_config['pro-rebuttal'], # type: ignore[index]
+        )
+
+    @task
+    def against_rebuttal(self) -> Task:
+        return Task(
+            config=self.tasks_config['against-rebuttal'], # type: ignore[index]
+        )
+
+    @task
     def judge_task(self) -> Task:
         return Task(
             config=self.tasks_config['judge_task'], # type: ignore[index]
