@@ -5,6 +5,7 @@ pro-argument:
     Start with the heading "Pro opening arguments on {topic}".
     A list of concise and clear arguments in favor of {topic}, each presented as a single sentence.
   agent: pro_debator
+  async_execution: true
 
 against-argument:
   description: >
@@ -13,6 +14,7 @@ against-argument:
     Start with the heading "Against opening arguments on {topic}".
     A list of concise and clear arguments against {topic}, each presented as a single sentence.
   agent: against_debator
+  async_execution: true
 
 pro-rebuttal:
   description: >
