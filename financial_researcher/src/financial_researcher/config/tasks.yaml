@@ -1,0 +1,26 @@
+research_task:
+  description: >
+    Conduct a thorough research on financials of {company}
+    Make sure you find deep facts and relevant information from primary sources 
+    (filings, earnings calls, regulator data) and cross-check key figures. The 
+    information should be up-to-date as of {current_date}.
+  expected_output: >
+    A structured, source-cited research brief covering company or market overview,
+    Key financials, recent developments, risks and data gaps. It makes no 
+    recommendation.
+  agent: researcher
+  
+
+reporting_task:
+  description: >
+    Build an insightful report based on the research findings on financials of 
+    {company}. State your recommendation clearly and provide supporting arguments 
+    based on the research findings.
+  expected_output: >
+    A concise analysis report with an executive summary, key insights, forecast 
+    or valuation, risks, assumptions and a clear recommendation.
+  agent: reporting_analyst
+  context:
+    - research_task
+  output_file: report.md
+  
